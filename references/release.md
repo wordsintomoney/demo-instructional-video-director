@@ -1,0 +1,12 @@
+# Release and revision
+- Source facts and action results verified; no invented behavior or private data.
+- Correct brand, spelling, title and CTA; appropriate educational outcome.
+- Correct aspect, resolution, fps, duration, audio scope and expected streams.
+- Text readable on mobile/desktop as appropriate; safe margins; no blank frames, clipping, overlapping text or displayed credentials.
+- Each annotation targets intended element at the intended phrase; inspect beginning, middle and end of each marker, scroll, click and transition.
+- Verify result frame, cover and closing card; captions synchronized.
+- Full decode with FFmpeg; check for warnings/errors; inspect encoded frames, not just HTML previews or pixel metrics.
+- Approved audio retained; no clipped syllables, unintended sounds, silence, or abrupt cuts; compare master timing and listen if possible.
+- Record normal-speed continuous audiovisual review or explicitly state what could not be reviewed; label a review candidate when required evidence is missing.
+- Preserve original inputs and editable timeline; version output files and note exact changes. For audio-only revisions copy video packets; for visual-only changes reuse exact approved audio. Recheck affected and adjacent scenes.
+- Verify downloaded deliverable bytes wherever supported. Include manifest, source/license notes and reproducible commands without private data, keys, dependency trees or rejected renders.

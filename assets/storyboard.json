@@ -1,0 +1,1 @@
+{"title":"Example: Save your work","format":{"width":1920,"height":1080,"fps":30},"scenes":[{"start":0,"end":4,"narration":"Select the Save button.","source":"original illustrative diagram","action":"none; illustration only","marker":{"target":"save-button","start":0.7,"drawEnd":1.3,"end":3.6},"expected":"highlighted Save control"}]}

@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Example annotation</title>
+<style>html,body{margin:0;height:100%;background:#edf5fa;font:24px system-ui;color:#16324a}main{height:100%;display:grid;place-items:center}svg{width:100%;height:100%;max-height:100%;display:block}</style>
+<main><svg viewBox="0 0 960 540" role="img" aria-label="Illustration of a Save button with a hand-drawn outline"><rect x="90" y="80" width="780" height="380" rx="22" fill="white"/><text x="130" y="147" font-size="32" font-weight="700">Save your work</text><text x="130" y="198" font-size="19">Illustrative example — not a live interface</text><rect id="save-button" x="625" y="340" width="180" height="60" rx="12" fill="#174a80"/><text x="715" y="378" text-anchor="middle" fill="white">Save</text><path id="mark" d="M615 325 Q705 316 813 327 Q835 350 818 412 Q715 426 610 410 Q596 369 615 325" fill="none" stroke="#df542e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></main>
+<script>
+const mark=document.getElementById('mark'),length=mark.getTotalLength();
+mark.style.strokeDasharray=String(length);
+let tween=null;
+function seek(t){const progress=Math.max(0,Math.min(1,(t-.7)/.6));mark.style.opacity=t>=.7&&t<3.6?'1':'0';
+if(window.gsap){if(!tween)tween=window.gsap.fromTo(mark,{strokeDashoffset:length},{strokeDashoffset:0,duration:1,ease:'none',paused:true});tween.progress(progress);}else mark.style.strokeDashoffset=String(length*(1-progress));}
+window.seek=seek;seek(2);
+</script></html>

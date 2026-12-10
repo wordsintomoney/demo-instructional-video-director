@@ -1,0 +1,14 @@
+interface:
+  display_name: Demo & Instructional Video Director
+  short_description: Create accurate, polished narrated videos
+  default_prompt: Use $create-demo-instructional-videos to plan and render a polished
+    instructional video.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
