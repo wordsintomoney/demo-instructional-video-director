@@ -25,6 +25,21 @@ Example prompt:
 | `scripts/` | Python preflight, voice-only mux and FFmpeg decode checks |
 | `agents/` | Optional agent metadata |
 
+## Sample videos: THE WEEDS UNIVERSITY
+
+See the original production method in action in **THE WEEDS UNIVERSITY**, Cambridge Jenkins IV's collection of 56 instructional and demonstration videos for his restaurant simulation game, THE WEEDS.
+
+**[Watch the complete sample video collection on Google Drive](https://drive.google.com/drive/folders/16Wh3Aas80n44YH8SorXXObaKceDVonwP)**
+
+Use these videos as visual references for:
+
+- Real application and gameplay capture.
+- Narration synchronized with on-screen actions.
+- Animated hand-drawn outlines and highlights that direct attention to specific interface elements.
+- Focused instructional sequences, pacing, framing and readable presentation.
+
+These are production examples, not required dependencies or templates that every video must imitate. The skill is application-agnostic and can be adapted to other software, products, educational topics and formats. The linked videos are externally hosted and are not included under this repository's MIT license.
+
 ## Tools and costs
 
 - HTML, CSS, JavaScript and SVG: composition and annotations.
